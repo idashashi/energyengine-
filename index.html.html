@@ -1,0 +1,1444 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Brief — Психологическое здоровье</title>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Nunito', sans-serif;
+      background: #f5f7f9;
+      color: #3a4a5c;
+      line-height: 1.7;
+      padding: 48px 24px;
+    }
+
+    .page {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+
+    /* Header */
+    .header {
+      background: #ffffff;
+      border-radius: 12px;
+      padding: 20px 28px;
+      margin-bottom: 16px;
+      border: 1.5px solid #c8dcea;
+    }
+
+    .header .label {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: #8ab4cc;
+      margin-bottom: 6px;
+    }
+
+    .header h1 {
+      font-size: 18px;
+      font-weight: 800;
+      color: #2c4a62;
+      margin-bottom: 4px;
+    }
+
+    .header .subtitle {
+      font-size: 12px;
+      color: #8aa5bc;
+      font-weight: 500;
+    }
+
+    /* Section */
+    .section {
+      background: #ffffff;
+      border-radius: 14px;
+      padding: 36px 44px;
+      margin-bottom: 24px;
+      border: 1.5px solid #c8dcea;
+    }
+
+    .section-tag {
+      display: inline-block;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: #7aaecf;
+      border: 1px solid #b8d8ee;
+      border-radius: 20px;
+      padding: 4px 12px;
+      margin-bottom: 14px;
+    }
+
+    .section h2 {
+      font-size: 18px;
+      font-weight: 800;
+      color: #2c4a62;
+      margin-bottom: 24px;
+      padding-bottom: 14px;
+      border-bottom: 1.5px solid #e4eef6;
+    }
+
+    /* Feature cards */
+    .features {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+
+    .feature-card {
+      border-radius: 10px;
+      padding: 18px 22px;
+      border: 1.5px solid #c8dcea;
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+    }
+
+    .feature-number {
+      background: #e4eef6;
+      color: #3a6a8a;
+      font-size: 13px;
+      font-weight: 800;
+      border-radius: 8px;
+      min-width: 30px;
+      height: 30px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .feature-content h3 {
+      font-size: 15px;
+      font-weight: 700;
+      color: #2c4a62;
+      margin-bottom: 4px;
+    }
+
+    .feature-content p {
+      font-size: 13.5px;
+      color: #5a7a96;
+      font-weight: 500;
+    }
+
+    /* Branch block */
+    .branch-block {
+      border-radius: 10px;
+      padding: 18px 22px;
+      margin-bottom: 20px;
+      border: 1.5px solid #c8dcea;
+    }
+
+    .branch-block h4 {
+      font-size: 12px;
+      font-weight: 700;
+      color: #5a8aaa;
+      margin-bottom: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+    }
+
+    .branch-options {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .branch-pill {
+      border: 1.5px solid #b8d8ee;
+      border-radius: 20px;
+      padding: 5px 14px;
+      font-size: 13px;
+      color: #3a6a8a;
+      font-weight: 600;
+      font-family: 'Nunito', sans-serif;
+    }
+
+    /* Big idea */
+    .big-idea {
+      border-radius: 10px;
+      padding: 22px 26px;
+      border: 1.5px solid #c8dcea;
+      margin-bottom: 20px;
+    }
+
+    .big-idea .quote {
+      font-size: 15.5px;
+      font-weight: 600;
+      color: #2c4a62;
+      font-style: italic;
+      line-height: 1.65;
+    }
+
+    /* Tags row */
+    .tags {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 20px;
+    }
+
+    .tag {
+      border: 1.5px solid #b8d8ee;
+      color: #3a6a8a;
+      border-radius: 8px;
+      padding: 5px 14px;
+      font-size: 13px;
+      font-weight: 700;
+      font-family: 'Nunito', sans-serif;
+    }
+
+    .text-block {
+      font-size: 14px;
+      color: #4a6a84;
+      margin-bottom: 16px;
+      font-weight: 500;
+    }
+
+    .text-block:last-child { margin-bottom: 0; }
+
+    /* Audience */
+    .audience-stages {
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+      margin-bottom: 20px;
+    }
+
+    .audience-card {
+      border: 1.5px solid #c8dcea;
+      border-radius: 12px;
+      padding: 22px 26px;
+    }
+
+    .stage-1 { border-left: 4px solid #6aadd5; }
+    .stage-2 { border-left: 4px solid #a0c8e0; }
+
+    .stage-label {
+      font-size: 12px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: #4a8aaa;
+      margin-bottom: 10px;
+      font-family: 'Nunito', sans-serif;
+    }
+
+    .stage-desc {
+      font-size: 13.5px;
+      color: #5a7a96;
+      font-weight: 500;
+      margin-bottom: 14px;
+    }
+
+    .audience-arrow {
+      text-align: center;
+      font-size: 20px;
+      color: #b0cfe0;
+      padding: 6px 0;
+    }
+
+    .audience-note {
+      border: 1.5px solid #c8dcea;
+      border-radius: 10px;
+      padding: 18px 22px;
+      margin-bottom: 4px;
+    }
+
+    .audience-note p {
+      font-size: 13.5px;
+      color: #4a6a84;
+      font-weight: 500;
+      line-height: 1.65;
+    }
+
+    /* Big Idea block */
+    .big-idea-section {
+      text-align: center;
+      padding: 20px 28px;
+    }
+
+    .big-idea-quote {
+      position: relative;
+      padding: 4px 0;
+    }
+
+    .big-quote-mark, .big-quote-close {
+      font-size: 32px;
+      font-weight: 800;
+      color: #c5dff0;
+      line-height: 1;
+      font-family: Georgia, serif;
+    }
+
+    .big-quote-text {
+      font-size: 15px;
+      font-weight: 700;
+      color: #2c4a62;
+      line-height: 1.55;
+      padding: 4px 0;
+    }
+
+    /* Founder quote */
+    .quote-section {}
+
+    .founder-quote {
+      border: 1.5px solid #c8dcea;
+      border-radius: 12px;
+      padding: 28px 32px;
+      margin-bottom: 20px;
+      position: relative;
+    }
+
+    .quote-mark {
+      font-size: 72px;
+      font-weight: 800;
+      color: #c5dff0;
+      line-height: 1;
+      position: absolute;
+      top: 10px;
+      left: 24px;
+      font-family: Georgia, serif;
+    }
+
+    .quote-body {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      padding-top: 32px;
+    }
+
+    .quote-item {
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+    }
+
+    .quote-num {
+      background: #e4eef6;
+      color: #3a6a8a;
+      font-size: 12px;
+      font-weight: 800;
+      border-radius: 6px;
+      min-width: 26px;
+      height: 26px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 1px;
+      font-family: 'Nunito', sans-serif;
+    }
+
+    .quote-item p {
+      font-size: 14.5px;
+      color: #2c4a62;
+      font-weight: 600;
+      line-height: 1.65;
+    }
+
+    .founder-belief {
+      font-size: 15px;
+      font-weight: 700;
+      color: #2c5a7a;
+      font-style: italic;
+      border-left: 3px solid #90c4e0;
+      padding-left: 16px;
+      margin-bottom: 16px;
+      line-height: 1.6;
+    }
+
+    .founder-name {
+      font-size: 13px;
+      font-weight: 700;
+      color: #8ab4cc;
+      text-align: right;
+    }
+
+    /* Trends */
+    .trends-block {
+      border: 1.5px solid #c8dcea;
+      border-radius: 10px;
+      padding: 20px 24px;
+      margin-top: 24px;
+      margin-bottom: 16px;
+    }
+
+    .trends-title {
+      font-size: 13px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: #4a8aaa;
+      margin-bottom: 10px;
+      font-family: 'Nunito', sans-serif;
+    }
+
+    .trends-who {
+      font-size: 13.5px;
+      color: #2c4a62;
+      font-weight: 500;
+      margin-bottom: 14px;
+      font-family: 'Nunito', sans-serif;
+    }
+
+    .trends-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .trend-item {
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+      font-size: 13px;
+      color: #4a6a84;
+      font-weight: 500;
+      font-family: 'Nunito', sans-serif;
+      line-height: 1.5;
+    }
+
+    .trend-group-label {
+      font-size: 12px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      color: #5a8aaa;
+      margin-top: 18px;
+      margin-bottom: 8px;
+      font-family: 'Nunito', sans-serif;
+    }
+
+    .trend-dot {
+      min-width: 6px;
+      height: 6px;
+      background: #90c4e0;
+      border-radius: 50%;
+      margin-top: 6px;
+      flex-shrink: 0;
+    }
+
+    /* Sources */
+    .sources-block {
+      border: 1.5px solid #e4eef6;
+      border-radius: 10px;
+      padding: 16px 22px;
+    }
+
+    .sources-title {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: #8ab4cc;
+      margin-bottom: 10px;
+      font-family: 'Nunito', sans-serif;
+    }
+
+    .sources-list {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .source-link {
+      font-size: 11.5px;
+      color: #5a8aaa;
+      text-decoration: none;
+      font-family: 'Nunito', sans-serif;
+      font-weight: 500;
+      border-bottom: 1px solid #ddeaf5;
+      padding-bottom: 5px;
+    }
+
+    .source-link:last-child { border-bottom: none; padding-bottom: 0; }
+    .source-link:hover { color: #2c5a7a; }
+
+    /* People grid */
+    .people-block-title {
+      font-size: 13px;
+      font-weight: 700;
+      color: #4a6a84;
+      margin-bottom: 16px;
+      font-style: italic;
+      line-height: 1.5;
+      font-family: 'Nunito', sans-serif;
+    }
+
+    .people-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    .person-card {
+      border: 1.5px solid #c8dcea;
+      border-radius: 10px;
+      padding: 14px 18px;
+    }
+
+    .person-name {
+      font-size: 14px;
+      font-weight: 800;
+      color: #2c4a62;
+      margin-bottom: 5px;
+      font-family: 'Nunito', sans-serif;
+    }
+
+    .person-desc {
+      font-size: 12.5px;
+      color: #5a7a96;
+      font-weight: 500;
+      line-height: 1.55;
+      font-family: 'Nunito', sans-serif;
+    }
+
+    /* Sensor grid */
+    .sensor-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-top: 14px;
+      margin-bottom: 14px;
+    }
+
+    .sensor-row {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      background: #f5fafd;
+      border-radius: 8px;
+      padding: 10px 14px;
+    }
+
+    .sensor-name {
+      font-size: 11px;
+      font-weight: 800;
+      color: #2c5a7a;
+      min-width: 96px;
+      padding-top: 1px;
+      font-family: 'Nunito', sans-serif;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .sensor-desc {
+      font-size: 12.5px;
+      color: #4a6a84;
+      font-weight: 500;
+      line-height: 1.5;
+      font-family: 'Nunito', sans-serif;
+    }
+
+    /* Wave map */
+    .wave-map-title {
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: #5a8aaa;
+      margin-top: 16px;
+      margin-bottom: 8px;
+      font-family: 'Nunito', sans-serif;
+    }
+
+    .wave-map {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-bottom: 14px;
+    }
+
+    .wave-map-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: #f5fafd;
+      border-radius: 8px;
+      padding: 8px 12px;
+    }
+
+    .wm-wave {
+      font-size: 11px;
+      font-weight: 800;
+      border-radius: 6px;
+      padding: 3px 10px;
+      min-width: 72px;
+      text-align: center;
+      font-family: 'Nunito', sans-serif;
+      flex-shrink: 0;
+    }
+
+    .delta  { background: #dde8f5; color: #2c4a7a; }
+    .theta  { background: #d8eef8; color: #1e5a7a; }
+    .alpha  { background: #d6f0ea; color: #1a5a4a; }
+    .beta   { background: #fde8d8; color: #7a3a1a; }
+    .gamma  { background: #ecdff5; color: #4a2a7a; }
+
+    .wm-state {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: #2c4a62;
+      min-width: 190px;
+      font-family: 'Nunito', sans-serif;
+      flex-shrink: 0;
+    }
+
+    .wm-signals {
+      font-size: 11px;
+      color: #5a7a96;
+      font-weight: 500;
+      font-family: 'Nunito', sans-serif;
+      line-height: 1.4;
+    }
+
+    .wave-inference {
+      font-size: 12.5px;
+      color: #2c4a62;
+      font-weight: 600;
+      border-left: 3px solid #90c4e0;
+      padding-left: 12px;
+      line-height: 1.55;
+      font-family: 'Nunito', sans-serif;
+    }
+
+    /* Problem block */
+    .problem-block {
+      border: 1.5px solid #c8dcea;
+      border-left: 4px solid #6aadd5;
+      border-radius: 10px;
+      padding: 18px 22px;
+      margin-bottom: 20px;
+    }
+
+    .problem-label {
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 1.2px;
+      color: #6aadd5;
+      margin-bottom: 8px;
+      font-family: 'Nunito', sans-serif;
+    }
+
+    .problem-text {
+      font-size: 14px;
+      color: #3a4a5c;
+      font-weight: 500;
+      line-height: 1.7;
+      font-family: 'Nunito', sans-serif;
+    }
+
+    /* Model pill */
+    .model-pill {
+      display: inline-block;
+      font-size: 10px;
+      font-weight: 700;
+      color: #4a8aaa;
+      border: 1px solid #b8d8ee;
+      border-radius: 20px;
+      padding: 2px 10px;
+      margin-left: 6px;
+      vertical-align: middle;
+      font-family: 'Nunito', sans-serif;
+      white-space: nowrap;
+    }
+
+    /* Results block */
+    .results-block {
+      border: 1.5px solid #c8dcea;
+      border-radius: 10px;
+      padding: 18px 22px;
+      margin-bottom: 20px;
+    }
+
+    .results-label {
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 1.2px;
+      color: #5a8aaa;
+      margin-bottom: 14px;
+      font-family: 'Nunito', sans-serif;
+    }
+
+    .results-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 12px;
+    }
+
+    .result-card {
+      border: 1.5px solid #ddeaf5;
+      border-radius: 8px;
+      padding: 14px 16px;
+    }
+
+    .result-time {
+      font-size: 13px;
+      font-weight: 800;
+      color: #2c5a7a;
+      margin-bottom: 8px;
+      font-family: 'Nunito', sans-serif;
+    }
+
+    .result-card p {
+      font-size: 12.5px;
+      color: #5a7a96;
+      font-weight: 500;
+      line-height: 1.55;
+      font-family: 'Nunito', sans-serif;
+    }
+
+    /* Competitive table */
+    .comp-table {
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+      border: 1.5px solid #c8dcea;
+      border-radius: 12px;
+      overflow: hidden;
+      margin-bottom: 20px;
+      font-family: 'Nunito', sans-serif;
+    }
+
+    .comp-header {
+      display: grid;
+      grid-template-columns: 1.6fr 1fr 1fr 1fr 1.5fr;
+      background: #eaf4fb;
+    }
+
+    .comp-row {
+      display: grid;
+      grid-template-columns: 1.6fr 1fr 1fr 1fr 1.5fr;
+      border-top: 1px solid #ddeaf5;
+    }
+
+    .comp-row:nth-child(even) { background: #fafcfe; }
+
+    .comp-cell {
+      padding: 10px 12px;
+      font-size: 12.5px;
+      color: #4a6a84;
+      font-weight: 500;
+      border-right: 1px solid #ddeaf5;
+      line-height: 1.45;
+    }
+
+    .comp-cell:last-child { border-right: none; }
+
+    .comp-header .comp-cell {
+      font-size: 11px;
+      font-weight: 800;
+      color: #2c5a7a;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+    }
+
+    .comp-feature {
+      font-weight: 700;
+      color: #2c4a62;
+      background: #f2f7fb;
+    }
+
+    .comp-ee-val {
+      background: #e6f3fb;
+      font-weight: 600;
+      color: #1a3d55;
+    }
+
+    .comp-header .comp-ee {
+      background: #c8e4f5;
+      color: #1a3d55;
+    }
+
+    .yes { color: #2a7a5a; font-weight: 700; }
+    .no  { color: #aabccc; }
+
+    .comp-insight {
+      font-size: 13.5px;
+      font-weight: 600;
+      color: #2c4a62;
+      border-left: 3px solid #6aadd5;
+      padding-left: 16px;
+      line-height: 1.65;
+      font-family: 'Nunito', sans-serif;
+    }
+
+    /* Wave grid */
+    .wave-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 12px;
+    }
+
+    .wave-item {
+      border: 1.5px solid #c8dcea;
+      border-radius: 8px;
+      padding: 7px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      min-width: 130px;
+    }
+
+    .wave-label {
+      font-size: 13px;
+      font-weight: 800;
+      color: #2c5a7a;
+      font-family: 'Nunito', sans-serif;
+    }
+
+    .wave-desc {
+      font-size: 11.5px;
+      font-weight: 500;
+      color: #7a9ab5;
+      font-family: 'Nunito', sans-serif;
+    }
+
+    /* ---- Venn Diagram Section ---- */
+    .venn-wrap {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 16px 0 8px;
+    }
+
+    svg text {
+      font-family: 'Nunito', sans-serif;
+    }
+  </style>
+</head>
+<body>
+<div class="page">
+
+  <!-- Header -->
+  <div class="header">
+    <div class="label">Product Brief · v0.1 · Draft</div>
+    <h1>Ментальное и психологическое здоровье.<br>Развитие сознания человека</h1>
+    <div class="subtitle">Биотех · Психология · Саморазвитие</div>
+  </div>
+
+  <!-- Big Idea -->
+  <div class="section big-idea-section">
+    <div class="section-tag">Big Idea</div>
+    <div class="big-idea-quote">
+      <div class="big-quote-text">Один осознанный человек меняет свою жизнь.<br>Миллион осознанных людей меняют мир.</div>
+    </div>
+  </div>
+
+  <!-- Section: Quote from Dasha -->
+  <div class="section quote-section">
+    <div class="section-tag">Видение основателя</div>
+    <h2>Зачем этот продукт</h2>
+
+    <div class="founder-quote">
+      <div class="quote-mark">"</div>
+      <div class="quote-body">
+        <div class="quote-item">
+          <span class="quote-num">1</span>
+          <p>Отслеживать своё состояние и управлять им.</p>
+        </div>
+        <div class="quote-item">
+          <span class="quote-num">2</span>
+          <p>Понимать, в какой момент ты провалился — впал в психологические программы и блоки и действуешь из них: страх, тревога, ограничения. Вовремя осознавать это через подсказки системы.</p>
+        </div>
+        <div class="quote-item">
+          <span class="quote-num">3</span>
+          <p>Иметь рычаги быстрого выхода в энергичное состояние — из которого хочется жить, строить бизнес, семью, любить, действовать созидательно.</p>
+        </div>
+        <div class="quote-item">
+          <span class="quote-num">4</span>
+          <p>Иметь доступ к инструментам саморегуляции: психолог, физические упражнения, питание, медитация, сон, отдых, занятие своим делом, концентрация на себе и поиск решений для улучшения качества своей жизни — и как следствие, всех вокруг.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="founder-belief">
+      Чем больше будет осознанных и здоровых людей — тем лучше и развитее будет мировое общество.
+    </div>
+
+    <div class="founder-name">— Даша, основатель</div>
+  </div>
+
+  <!-- Section 1: Исходное описание -->
+  <div class="section">
+    <div class="section-tag">Раздел 1</div>
+    <h2>Описание продукта</h2>
+
+    <!-- Problem -->
+    <div class="problem-block">
+      <div class="problem-label">Проблема</div>
+      <p class="problem-text">Человек не замечает момент, когда переходит из ресурсного состояния в реактивное. Он принимает решения из страха, тревоги или усталости — и не осознаёт этого. В лучшем случае идёт к психологу раз в неделю, а живёт в дисфункции остальные шесть дней. Инструментов для работы с собой в моменте — нет. Тело и настроение дают сигналы, но человек не умеет их читать и не знает что делать, когда они приходят.</p>
+    </div>
+
+    <!-- Features -->
+    <div class="features">
+      <div class="feature-card">
+        <div class="feature-number">1</div>
+        <div class="feature-content">
+          <h3>Кольцо — датчики</h3>
+          <p>Кольцо не измеряет мозговые волны напрямую — оно считывает биосигналы тела, которые коррелируют с нейронными состояниями, и через AI-модель распознаёт, в каком волновом режиме находится нервная система прямо сейчас. <span class="model-pill">Одноразовая покупка</span></p>
+
+          <div class="sensor-grid">
+            <div class="sensor-row">
+              <div class="sensor-name">HRV</div>
+              <div class="sensor-desc">Вариабельность сердечного ритма — главный прокси нервной системы. Высокий HRV = парасимпатика, восстановление → альфа/тета. Низкий HRV + высокий пульс = симпатика, стресс → бета.</div>
+            </div>
+            <div class="sensor-row">
+              <div class="sensor-name">Температура</div>
+              <div class="sensor-desc">При стрессе тело гонит кровь к ядру — конечности холодеют. Падение температуры на пальце = система перешла в режим защиты → бета-перегруз.</div>
+            </div>
+            <div class="sensor-row">
+              <div class="sensor-name">EDA / GSR</div>
+              <div class="sensor-desc">Электропроводимость кожи реагирует на эмоциональное возбуждение быстрее, чем человек осознаёт. Скачок = триггер сработал. Используется в клинических исследованиях стресса.</div>
+            </div>
+            <div class="sensor-row">
+              <div class="sensor-name">ЧСС + дыхание</div>
+              <div class="sensor-desc">Ритм дыхания напрямую связан с нейронным состоянием. Медленное глубокое → парасимпатика → альфа. Учащённое поверхностное → симпатика → бета.</div>
+            </div>
+            <div class="sensor-row">
+              <div class="sensor-name">Стадии сна</div>
+              <div class="sensor-desc">Единственное место прямого соответствия волнам: дельта = глубокий сон, тета = REM, альфа = засыпание и пробуждение. Кольцо отслеживает это ночью.</div>
+            </div>
+          </div>
+
+          <div class="wave-map-title">Как биосигналы матчатся с волновыми состояниями</div>
+          <div class="wave-map">
+            <div class="wave-map-row">
+              <div class="wm-wave delta">δ Дельта</div>
+              <div class="wm-state">Глубокий сон · восстановление</div>
+              <div class="wm-signals">ЧСС ↓↓ · HRV высокий · температура стабильная · дыхание медленное</div>
+            </div>
+            <div class="wave-map-row">
+              <div class="wm-wave theta">θ Тета</div>
+              <div class="wm-state">Медитация · интуиция · REM</div>
+              <div class="wm-signals">HRV вариативный · ЧСС низкий · EDA спокойный · температура тёплая</div>
+            </div>
+            <div class="wave-map-row">
+              <div class="wm-wave alpha">α Альфа</div>
+              <div class="wm-state">Поток · расслабленное внимание</div>
+              <div class="wm-signals">HRV высокий · ЧСС умеренный · EDA низкий · дыхание ровное</div>
+            </div>
+            <div class="wave-map-row">
+              <div class="wm-wave beta">β Бета</div>
+              <div class="wm-state">Фокус / тревога · перегруз</div>
+              <div class="wm-signals">HRV ↓ · ЧСС ↑ · температура падает · EDA скачет · дыхание учащается</div>
+            </div>
+            <div class="wave-map-row">
+              <div class="wm-wave gamma">γ Гамма</div>
+              <div class="wm-state">Пиковая когниция · инсайт</div>
+              <div class="wm-signals">HRV специфический паттерн · ЧСС умеренно высокий · EDA активный</div>
+            </div>
+          </div>
+
+          <div class="wave-inference">
+            Комбинация этих сигналов + AI-модель → точность распознавания нейронного состояния <strong>70–85%</strong>. Чем дольше используется — тем точнее: модель обучается на конкретном человеке.
+          </div>
+        </div>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-number">2</div>
+        <div class="feature-content">
+          <h3>Приложение — самоанализ и инструменты</h3>
+          <p>Читает сигналы кольца и переводит их на язык состояний: бета-перегруз, альфа-поток, тета-восстановление. Предлагает инструменты выхода в моменте — дыхание, медитация, движение, рефлексия. Обучает регулировать состояние самостоятельно. <span class="model-pill">Базовый — бесплатно</span></p>
+        </div>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-number">3</div>
+        <div class="feature-content">
+          <h3>AI-компаньон</h3>
+          <p>Персонализированный ИИ, который знает твои паттерны, триггеры и динамику состояний. Не ставит диагнозы — сопровождает: задаёт вопросы, отражает, предлагает практики. Чем дольше используется — тем точнее понимает. Собирает данные о паттернах состояний как стратегический актив продукта. <span class="model-pill">Подписка — премиум</span></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Branch -->
+    <div class="branch-block">
+      <h4>Кольцо фиксирует сигнал → система предлагает путь</h4>
+      <div class="branch-options">
+        <div class="branch-pill">Мышление / когниция</div>
+        <div class="branch-pill">Спорт / тело</div>
+        <div class="branch-pill">Сон / восстановление</div>
+        <div class="branch-pill">AI-компаньон</div>
+      </div>
+    </div>
+
+    <!-- Results -->
+    <div class="results-block">
+      <div class="results-label">Измеримый результат</div>
+      <div class="results-grid">
+        <div class="result-card">
+          <div class="result-time">30 дней</div>
+          <p>Начинает замечать свои триггеры. Знает, в каком состоянии просыпается, как реагирует на стресс, какие ситуации выбивают из ресурса.</p>
+        </div>
+        <div class="result-card">
+          <div class="result-time">90 дней</div>
+          <p>Научился прерывать реактивные паттерны в моменте. Время выхода из «провала» сокращается. Уровень энергии и концентрации растут.</p>
+        </div>
+        <div class="result-card">
+          <div class="result-time">6 месяцев</div>
+          <p>Устойчивое изменение базового состояния. Меньше тревожных эпизодов, больше осознанных решений, субъективное ощущение контроля над жизнью.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="big-idea">
+      <div class="quote">
+        «Тело и психика обладают саморегуляцией больше, чем мы сейчас думаем.»
+      </div>
+    </div>
+
+    <div class="tags">
+      <div class="tag">Биотех</div>
+      <div class="tag">Психология</div>
+      <div class="tag">Саморазвитие</div>
+      <div class="tag">Осознанность</div>
+      <div class="tag">Саморегуляция</div>
+    </div>
+  </div>
+
+  <!-- Section 2: Рынок — три пересекающихся круга -->
+  <div class="section">
+    <div class="section-tag">Раздел 2</div>
+    <h2>Рынок — три пересекающихся мира</h2>
+
+    <div class="venn-wrap">
+      <svg width="100%" viewBox="0 0 1020 640" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <marker id="arr" markerWidth="7" markerHeight="5" refX="5" refY="2.5" orient="auto">
+            <polygon points="0 0, 7 2.5, 0 5" fill="#90c4e0"/>
+          </marker>
+          <clipPath id="cB"><circle cx="290" cy="225" r="170"/></clipPath>
+          <clipPath id="cP"><circle cx="570" cy="225" r="170"/></clipPath>
+          <clipPath id="cS"><circle cx="430" cy="410" r="170"/></clipPath>
+        </defs>
+
+        <!-- Satellite circles -->
+        <circle cx="60" cy="100" r="68" fill="#f2f8fc" stroke="#9cc7e0" stroke-width="1.5"/>
+        <circle cx="60" cy="420" r="60" fill="#f2f8fc" stroke="#9cc7e0" stroke-width="1.5"/>
+        <circle cx="960" cy="100" r="68" fill="#f2f8fc" stroke="#9cc7e0" stroke-width="1.5"/>
+        <circle cx="960" cy="420" r="60" fill="#f2f8fc" stroke="#9cc7e0" stroke-width="1.5"/>
+
+        <!-- Arrows big → small -->
+        <line x1="141" y1="144" x2="120" y2="132" stroke="#90c4e0" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#arr)"/>
+        <line x1="160" y1="335" x2="106" y2="381" stroke="#90c4e0" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#arr)"/>
+        <line x1="732" y1="173" x2="895" y2="121" stroke="#90c4e0" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#arr)"/>
+        <line x1="722" y1="301" x2="906" y2="393" stroke="#90c4e0" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#arr)"/>
+
+        <!-- Base circles -->
+        <circle cx="290" cy="225" r="170" fill="#eaf4fb" fill-opacity="0.75" stroke="#9cc7e0" stroke-width="2"/>
+        <circle cx="570" cy="225" r="170" fill="#e8f2f9" fill-opacity="0.75" stroke="#9cc7e0" stroke-width="2"/>
+        <circle cx="430" cy="410" r="170" fill="#ebf5fb" fill-opacity="0.75" stroke="#9cc7e0" stroke-width="2"/>
+
+        <!-- Intersection overlays -->
+        <circle cx="570" cy="225" r="170" fill="#c5dff0" fill-opacity="0.35" clip-path="url(#cB)"/>
+        <circle cx="430" cy="410" r="170" fill="#b8d8ee" fill-opacity="0.28" clip-path="url(#cB)"/>
+        <circle cx="430" cy="410" r="170" fill="#b8d8ee" fill-opacity="0.28" clip-path="url(#cP)"/>
+
+        <!-- БИОТЕХ — left exclusive zone -->
+        <text x="185" y="175" text-anchor="middle" font-size="15" font-weight="800" fill="#2c5a7a" font-family="Nunito,sans-serif">Биотех</text>
+        <text x="185" y="194" text-anchor="middle" font-size="11" fill="#7aaabb" font-family="Nunito,sans-serif">Wearables · HRV · девайсы</text>
+        <text x="185" y="226" text-anchor="middle" font-size="21" font-weight="800" fill="#1a3d55" font-family="Nunito,sans-serif">$57B→$499B</text>
+        <text x="185" y="248" text-anchor="middle" font-size="11" fill="#5a8aaa" font-family="Nunito,sans-serif">к 2035 · CAGR 21.6%</text>
+
+        <!-- ПСИХОЛОГИЯ — right exclusive zone -->
+        <text x="675" y="175" text-anchor="middle" font-size="15" font-weight="800" fill="#2c5a7a" font-family="Nunito,sans-serif">Психология</text>
+        <text x="675" y="194" text-anchor="middle" font-size="11" fill="#7aaabb" font-family="Nunito,sans-serif">Mental Health</text>
+        <text x="675" y="226" text-anchor="middle" font-size="21" font-weight="800" fill="#1a3d55" font-family="Nunito,sans-serif">$460B→$611B</text>
+        <text x="675" y="248" text-anchor="middle" font-size="11" fill="#5a8aaa" font-family="Nunito,sans-serif">к 2035 · CAGR 6.8%</text>
+
+        <!-- САМОРАЗВИТИЕ — bottom exclusive zone -->
+        <text x="430" y="492" text-anchor="middle" font-size="15" font-weight="800" fill="#2c5a7a" font-family="Nunito,sans-serif">Саморазвитие</text>
+        <text x="430" y="511" text-anchor="middle" font-size="11" fill="#7aaabb" font-family="Nunito,sans-serif">Personal Development</text>
+        <text x="430" y="543" text-anchor="middle" font-size="21" font-weight="800" fill="#1a3d55" font-family="Nunito,sans-serif">$51B→$90B</text>
+        <text x="430" y="565" text-anchor="middle" font-size="11" fill="#5a8aaa" font-family="Nunito,sans-serif">к 2034 · CAGR 8%</text>
+
+        <!-- Energy Engine — center -->
+        <text x="430" y="293" text-anchor="middle" font-size="14" font-weight="800" fill="#1a3d55" font-family="Nunito,sans-serif">Energy</text>
+        <text x="430" y="311" text-anchor="middle" font-size="14" font-weight="800" fill="#1a3d55" font-family="Nunito,sans-serif">Engine</text>
+
+        <!-- Digital Health -->
+        <text x="60" y="84" text-anchor="middle" font-size="10" font-weight="800" fill="#2c5a7a" font-family="Nunito,sans-serif">Digital Health</text>
+        <text x="60" y="102" text-anchor="middle" font-size="11" font-weight="700" fill="#1a3d55" font-family="Nunito,sans-serif">$350–490B</text>
+        <text x="60" y="119" text-anchor="middle" font-size="9.5" fill="#5a8aaa" font-family="Nunito,sans-serif">CAGR ~15%</text>
+
+        <!-- Wearables Pharma -->
+        <text x="60" y="403" text-anchor="middle" font-size="10" font-weight="800" fill="#2c5a7a" font-family="Nunito,sans-serif">Wearables Pharma</text>
+        <text x="60" y="421" text-anchor="middle" font-size="11" font-weight="700" fill="#1a3d55" font-family="Nunito,sans-serif">$4B</text>
+        <text x="60" y="438" text-anchor="middle" font-size="9.5" fill="#5a8aaa" font-family="Nunito,sans-serif">CAGR 20.2%</text>
+
+        <!-- Meditation Apps -->
+        <text x="960" y="84" text-anchor="middle" font-size="10" font-weight="800" fill="#2c5a7a" font-family="Nunito,sans-serif">Meditation Apps</text>
+        <text x="960" y="102" text-anchor="middle" font-size="11" font-weight="700" fill="#1a3d55" font-family="Nunito,sans-serif">$1.2B→$3.2B</text>
+        <text x="960" y="119" text-anchor="middle" font-size="9.5" fill="#5a8aaa" font-family="Nunito,sans-serif">CAGR 14.5%</text>
+
+        <!-- Corporate Wellness -->
+        <text x="960" y="403" text-anchor="middle" font-size="10" font-weight="800" fill="#2c5a7a" font-family="Nunito,sans-serif">Corporate Wellness</text>
+        <text x="960" y="421" text-anchor="middle" font-size="10" fill="#5a8aaa" font-family="Nunito,sans-serif">растёт · 59% США</text>
+      </svg>
+    </div>
+
+    <!-- Trends -->
+    <div class="trends-block">
+      <div class="trends-title">Предпосылки и тренды</div>
+
+      <div class="trend-group-label">Рост психических расстройств</div>
+      <div class="trends-who">По данным ВОЗ (2025): <strong>более 1 миллиарда человек</strong> живут с психическими расстройствами.</div>
+      <div class="trends-list">
+        <div class="trend-item"><span class="trend-dot"></span><span>Депрессия: 332 млн случаев (2021) → прогноз <strong>466+ млн к 2040</strong></span></div>
+        <div class="trend-item"><span class="trend-dot"></span><span>Тревога: 359 млн случаев (2021) → прогноз <strong>515+ млн к 2040</strong></span></div>
+        <div class="trend-item"><span class="trend-dot"></span><span>COVID-19 дал <strong>+25%</strong> к распространённости тревоги и депрессии за 2 года</span></div>
+        <div class="trend-item"><span class="trend-dot"></span><span>Особенно уязвимая группа: <strong>10–29 лет</strong> — резкий рост после пандемии</span></div>
+        <div class="trend-item"><span class="trend-dot"></span><span>Психические расстройства — <strong>2-я по величине причина</strong> долгосрочной нетрудоспособности в мире</span></div>
+      </div>
+
+      <div class="trend-group-label">Продолжительность жизни и качество сознания</div>
+      <div class="trends-list">
+        <div class="trend-item"><span class="trend-dot"></span><span>Средняя продолжительность жизни в мире — <strong>73.49 лет в 2025</strong> (Our World in Data / Macrotrends), прогноз роста до <strong>81.7 лет к 2100</strong></span></div>
+        <div class="trend-item"><span class="trend-dot"></span><span>Живут дольше — но <strong>не здоровее психически</strong>: количество лет с расстройствами растёт быстрее, чем продолжительность здоровой жизни</span></div>
+        <div class="trend-item"><span class="trend-dot"></span><span>Запрос сместился: от «прожить дольше» к <strong>«прожить лучше»</strong> — качество сознания становится приоритетом</span></div>
+      </div>
+
+      <div class="trend-group-label">Выгорание и стресс — глобальная эпидемия</div>
+      <div class="trends-list">
+        <div class="trend-item"><span class="trend-dot"></span><span><strong>43%+ сотрудников</strong> по всему миру испытывают выгорание (рост с 38% в 2023 году)</span></div>
+        <div class="trend-item"><span class="trend-dot"></span><span>Выгорание обошлось мировой экономике в <strong>$438 млрд потерь производительности</strong> в 2024 году</span></div>
+        <div class="trend-item"><span class="trend-dot"></span><span>Поколение Z: уровень выгорания превышает <strong>50%</strong> — самое тревожное поколение в истории</span></div>
+        <div class="trend-item"><span class="trend-dot"></span><span>Только <strong>53% сотрудников</strong> знают, как получить доступ к ментальной поддержке через работодателя</span></div>
+      </div>
+
+      <div class="trend-group-label">Разочарование в традиционной терапии</div>
+      <div class="trends-list">
+        <div class="trend-item"><span class="trend-dot"></span><span>Острый дефицит специалистов: очередь к психологу в развитых странах — <strong>от 3 до 12 недель</strong></span></div>
+        <div class="trend-item"><span class="trend-dot"></span><span>Стоимость терапии остаётся барьером для большинства: <strong>$100–300 за сессию</strong> в США и Европе</span></div>
+        <div class="trend-item"><span class="trend-dot"></span><span>Растёт интерес к <strong>превентивной психологии</strong> и инструментам саморегуляции вместо реактивного лечения</span></div>
+      </div>
+
+      <div class="trend-group-label">Технологии открывают новую эру</div>
+      <div class="trends-list">
+        <div class="trend-item"><span class="trend-dot"></span><span>Wearables переходят от фитнеса к <strong>психофизиологическому мониторингу</strong>: HRV, кортизол, качество сна</span></div>
+        <div class="trend-item"><span class="trend-dot"></span><span>ИИ-инструменты ментального здоровья привлекли <strong>$1.5 млрд инвестиций</strong> только в 2024 году</span></div>
+        <div class="trend-item"><span class="trend-dot"></span><span>Биохакинг и нейропластичность из нишевых концепций становятся <strong>мейнстримом</strong></span></div>
+      </div>
+    </div>
+
+    <!-- Sources -->
+    <div class="sources-block">
+      <div class="sources-title">Источники</div>
+      <div class="sources-list">
+        <a class="source-link" href="https://www.who.int/news/item/02-09-2025-over-a-billion-people-living-with-mental-health-conditions-services-require-urgent-scale-up" target="_blank">WHO (2025) — Over a billion people living with mental health conditions</a>
+        <a class="source-link" href="https://www.sciencedirect.com/science/article/abs/pii/S0165032725017410" target="_blank">ScienceDirect — Global burden of anxiety and depression: forecasts to 2040</a>
+        <a class="source-link" href="https://www.macrotrends.net/global-metrics/countries/wld/world/life-expectancy" target="_blank">Macrotrends — World Life Expectancy 1950–2025 & Future Projections</a>
+        <a class="source-link" href="https://database.earth/population/life-expectancy" target="_blank">Database.Earth — Global Life Expectancy projections to 2100</a>
+        <a class="source-link" href="https://meditopia.com/en/forwork/articles/employee-burnout-statistics" target="_blank">Meditopia — Employee Burnout Statistics 2026: Global & Workplace Insights</a>
+        <a class="source-link" href="https://www.spill.chat/mental-health-statistics/workplace-burnout-statistics" target="_blank">Spill — 64 Workplace Burnout Statistics 2024</a>
+        <a class="source-link" href="https://www.marketresearchfuture.com/reports/mental-health-market-12354" target="_blank">Market Research Future — Mental Health Market Size & Growth 2035</a>
+        <a class="source-link" href="https://www.precedenceresearch.com/personal-development-market" target="_blank">Precedence Research — Personal Development Market to $90.86B by 2035</a>
+        <a class="source-link" href="https://www.prnewswire.com/news-releases/wearable-medical-devices-market-poised-for-usd-499-2-billion-by-2035--strategic-insights-for-cxos-and-healthcare-leaders-302579862.html" target="_blank">PR Newswire — Wearable Medical Devices Market to $499.2B by 2035</a>
+        <a class="source-link" href="https://www.prnewswire.com/news-releases/mindfulness-meditation-apps-market-set-to-surge-from-usd-1-2-billion-in-2024-to-usd-3-2-billion-by-2033--experiencing-a-robust-cagr-of-14-5---market-research-intellect-302578556.html" target="_blank">PR Newswire — Mindfulness Meditation Apps Market $1.2B→$3.2B by 2033</a>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Section: Целевая аудитория -->
+  <div class="section">
+    <div class="section-tag">Целевая аудитория</div>
+    <h2>Кто это покупает</h2>
+
+    <div class="audience-stages">
+
+      <div class="audience-card stage-1">
+        <div class="stage-label">Этап 1 — Первые пользователи</div>
+        <p class="stage-desc">Высокоразвитый слой людей, открытых к инновациям и работе над собой:</p>
+        <div class="audience-tags">
+          <div class="tag">Предприниматели</div>
+          <div class="tag">Бизнесмены</div>
+          <div class="tag">Учёные и исследователи</div>
+          <div class="tag">Лидеры в искусстве</div>
+          <div class="tag">Лидеры в психологии</div>
+          <div class="tag">Лидеры в саморазвитии</div>
+          <div class="tag">Практики личностного роста</div>
+        </div>
+      </div>
+
+      <div class="audience-arrow">↓</div>
+
+      <div class="audience-card stage-2">
+        <div class="stage-label">Этап 2 — Массовая аудитория</div>
+        <p class="stage-desc">Широкий сегмент: развитие, психология, ментальное здоровье.</p>
+      </div>
+
+    </div>
+
+    <div class="audience-note">
+      <p>Такое разделение связано с тем, что идея продукта пока не доступна широкой аудитории — и требует адаптации. Для Этапа 1 инструмент уже имеет ценность: спрос нарастает по мере того, как подход переходит из области «метафизики» в практически обоснованный, пусть и без громкой доказательной базы.</p>
+    </div>
+
+    <div class="founder-belief" style="margin-top: 20px; margin-bottom: 0;">
+      Продукт инновационный — и доступен к пониманию для узкого круга людей с широким влиянием на массы: через рабочие места и медиа.
+    </div>
+
+  </div>
+
+  <!-- Section 3: Наука, Метафизика, Биоритмы -->
+  <div class="section">
+    <div class="section-tag">Раздел 3</div>
+    <h2>Фундамент продукта</h2>
+
+    <div class="features">
+
+      <div class="feature-card">
+        <div class="feature-number">1</div>
+        <div class="feature-content">
+          <h3>Наука</h3>
+          <p>Продукт стоит на доказательной базе: нейробиология, поливагальная теория, психофизиология стресса. Данные с девайса — измеримы, воспроизводимы, верифицируемы.</p>
+        </div>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-number">2</div>
+        <div class="feature-content">
+          <h3>Метафизика</h3>
+          <p>Более широкий взгляд на природу сознания, намерения и связи разума с телом. То, что пока не поддаётся измерению — но влияет на состояние человека и задаёт смысловой контекст продукта.</p>
+        </div>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-number">3</div>
+        <div class="feature-content">
+          <h3>Биоритмы — волны мозга</h3>
+          <p>Паттерны активности нервной системы, на которые можно влиять и которые можно считывать.</p>
+          <div class="wave-grid">
+            <div class="wave-item">
+              <span class="wave-label">Дельта</span>
+              <span class="wave-desc">глубокий сон, восстановление</span>
+            </div>
+            <div class="wave-item">
+              <span class="wave-label">Тета</span>
+              <span class="wave-desc">медитация, интуиция, гипноз</span>
+            </div>
+            <div class="wave-item">
+              <span class="wave-label">Альфа</span>
+              <span class="wave-desc">расслабленное внимание, поток</span>
+            </div>
+            <div class="wave-item">
+              <span class="wave-label">Бета</span>
+              <span class="wave-desc">фокус, аналитическое мышление</span>
+            </div>
+            <div class="wave-item">
+              <span class="wave-label">Гамма</span>
+              <span class="wave-desc">пиковая когниция, инсайт</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Section: Авторы и лидеры -->
+  <div class="section">
+    <div class="section-tag">Вдохновение и контекст</div>
+    <h2>Люди, которые это чувствовали</h2>
+
+    <!-- Block 1: Исследователи -->
+    <div class="people-block-title">Авторы и деятели, которые исследовали эту тему и принимали её значимость для собственной жизни</div>
+
+    <div class="people-grid">
+      <div class="person-card">
+        <div class="person-name">Рик Рубин</div>
+        <div class="person-desc">Продюсер и творец. Практика осознанности как основа творческого процесса — его книга «Созидательный акт» об этом целиком.</div>
+      </div>
+      <div class="person-card">
+        <div class="person-name">Альберт Эйнштейн</div>
+        <div class="person-desc">Верил в интуицию и внутренние образы как источник открытий. «Воображение важнее знания» — про доступ к более глубокому уровню сознания.</div>
+      </div>
+      <div class="person-card">
+        <div class="person-name">Никола Тесла</div>
+        <div class="person-desc">Описывал свои изобретения как видения, приходящие в состоянии изменённого сознания. Говорил о связи человека с полем вселенской энергии.</div>
+      </div>
+      <div class="person-card">
+        <div class="person-name">Карл Юнг</div>
+        <div class="person-desc">Основатель аналитической психологии. Ввёл понятия коллективного бессознательного, архетипов и индивидуации — пути к целостному «я».</div>
+      </div>
+      <div class="person-card">
+        <div class="person-name">Михай Чиксентмихайи</div>
+        <div class="person-desc">Автор концепции потока (flow) — состояния пиковой продуктивности и счастья. Доказал, что управляемое внимание = управляемое качество жизни.</div>
+      </div>
+      <div class="person-card">
+        <div class="person-name">Виктор Франкл</div>
+        <div class="person-desc">Психиатр, переживший Холокост. Создал логотерапию: смысл и осознанность как основа выживания и восстановления психики.</div>
+      </div>
+      <div class="person-card">
+        <div class="person-name">Рам Дасс</div>
+        <div class="person-desc">Психолог Гарварда, ставший проводником практик осознанности на Западе. Автор «Be Here Now» — библии присутствия в моменте.</div>
+      </div>
+      <div class="person-card">
+        <div class="person-name">Дипак Чопра</div>
+        <div class="person-desc">Врач и исследователь. Соединил квантовую физику, аюрведу и психологию в единую систему саморегуляции и исцеления.</div>
+      </div>
+    </div>
+
+    <!-- Block 2: Лидеры -->
+    <div class="people-block-title" style="margin-top: 28px;">Лидеры, которые публично говорят о работе с сознанием и практике медитации</div>
+
+    <div class="people-grid">
+      <div class="person-card">
+        <div class="person-name">Тони Роббинс</div>
+        <div class="person-desc">Коуч и предприниматель. Состояние — его главный инструмент. Учит управлять физиологией и мышлением для немедленного изменения результатов.</div>
+      </div>
+      <div class="person-card">
+        <div class="person-name">Рэй Далио</div>
+        <div class="person-desc">Основатель Bridgewater. Практикует трансцендентальную медитацию с 1970-х, называет её «главным фактором своего успеха».</div>
+      </div>
+      <div class="person-card">
+        <div class="person-name">Джек Дорси</div>
+        <div class="person-desc">Сооснователь Twitter и Square. Ежегодно проходит 10-дневные ретриты Vipassana. Говорит о медитации как об операционной системе разума.</div>
+      </div>
+      <div class="person-card">
+        <div class="person-name">Опра Уинфри</div>
+        <div class="person-desc">Медиамагнат и филантроп. Открыто говорит о медитации, психологической работе и осознанности как о фундаменте своей жизни и карьеры.</div>
+      </div>
+      <div class="person-card">
+        <div class="person-name">Стив Джобс</div>
+        <div class="person-desc">Практиковал дзен-буддизм с юности. Говорил, что медитация научила его концентрировать интуицию и отсекать лишнее — отсюда минимализм Apple.</div>
+      </div>
+      <div class="person-card">
+        <div class="person-name">Аришна Хаффингтон</div>
+        <div class="person-desc">Основательница Thrive Global. После коллапса от переутомления перестроила жизнь вокруг сна, медитации и внутреннего состояния.</div>
+      </div>
+      <div class="person-card">
+        <div class="person-name">Уилл Смит</div>
+        <div class="person-desc">Актёр и продюсер. Открыто рассказывает о работе с психологическими блоками, страхами и трансформации мышления как о ключе к результатам.</div>
+      </div>
+      <div class="person-card">
+        <div class="person-name">Тим Феррис</div>
+        <div class="person-desc">Автор и инвестор. В опросе 200+ топ-перформеров мира выяснил: медитация — общая практика №1. Сам практикует ежедневно.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Section: Конкурентный анализ -->
+  <div class="section">
+    <div class="section-tag">Конкурентный анализ</div>
+    <h2>Energy Engine vs. рынок</h2>
+
+    <div class="comp-table">
+      <div class="comp-header">
+        <div class="comp-cell comp-feature">Параметр</div>
+        <div class="comp-cell comp-whoop">Whoop</div>
+        <div class="comp-cell comp-oura">Oura</div>
+        <div class="comp-cell comp-garmin">Garmin</div>
+        <div class="comp-cell comp-ee">Energy Engine</div>
+      </div>
+
+      <div class="comp-row">
+        <div class="comp-cell comp-feature">Форм-фактор</div>
+        <div class="comp-cell">Браслет</div>
+        <div class="comp-cell">Кольцо</div>
+        <div class="comp-cell">Часы</div>
+        <div class="comp-cell comp-ee-val">Кольцо</div>
+      </div>
+
+      <div class="comp-row">
+        <div class="comp-cell comp-feature">HRV</div>
+        <div class="comp-cell yes">✓</div>
+        <div class="comp-cell yes">✓</div>
+        <div class="comp-cell yes">✓</div>
+        <div class="comp-cell yes comp-ee-val">✓</div>
+      </div>
+
+      <div class="comp-row">
+        <div class="comp-cell comp-feature">Температура кожи</div>
+        <div class="comp-cell yes">✓</div>
+        <div class="comp-cell yes">✓</div>
+        <div class="comp-cell yes">✓ (часть моделей)</div>
+        <div class="comp-cell yes comp-ee-val">✓</div>
+      </div>
+
+      <div class="comp-row">
+        <div class="comp-cell comp-feature">EDA / GSR стресс</div>
+        <div class="comp-cell no">—</div>
+        <div class="comp-cell no">—</div>
+        <div class="comp-cell">✓ (часть моделей)</div>
+        <div class="comp-cell yes comp-ee-val">✓</div>
+      </div>
+
+      <div class="comp-row">
+        <div class="comp-cell comp-feature">Стадии сна</div>
+        <div class="comp-cell yes">✓</div>
+        <div class="comp-cell yes">✓</div>
+        <div class="comp-cell yes">✓</div>
+        <div class="comp-cell yes comp-ee-val">✓</div>
+      </div>
+
+      <div class="comp-row">
+        <div class="comp-cell comp-feature">Фокус</div>
+        <div class="comp-cell">Recovery / спорт</div>
+        <div class="comp-cell">Сон / готовность</div>
+        <div class="comp-cell">Фитнес / GPS</div>
+        <div class="comp-cell comp-ee-val">Психология / сознание</div>
+      </div>
+
+      <div class="comp-row">
+        <div class="comp-cell comp-feature">Язык состояний</div>
+        <div class="comp-cell no">Strain / Recovery</div>
+        <div class="comp-cell no">Readiness score</div>
+        <div class="comp-cell no">Body Battery</div>
+        <div class="comp-cell yes comp-ee-val">α β θ δ γ — волны</div>
+      </div>
+
+      <div class="comp-row">
+        <div class="comp-cell comp-feature">Психологические инструменты</div>
+        <div class="comp-cell no">—</div>
+        <div class="comp-cell no">—</div>
+        <div class="comp-cell no">—</div>
+        <div class="comp-cell yes comp-ee-val">✓ Самоанализ, практики, инструменты выхода</div>
+      </div>
+
+      <div class="comp-row">
+        <div class="comp-cell comp-feature">AI-компаньон</div>
+        <div class="comp-cell no">—</div>
+        <div class="comp-cell no">Базовый чат</div>
+        <div class="comp-cell no">—</div>
+        <div class="comp-cell yes comp-ee-val">✓ Персонализированный, обучается на пользователе</div>
+      </div>
+
+      <div class="comp-row">
+        <div class="comp-cell comp-feature">Модель монетизации</div>
+        <div class="comp-cell">Подписка $30/мес (без устройства)</div>
+        <div class="comp-cell">Кольцо $299 + $6/мес</div>
+        <div class="comp-cell">Устройство $200–900</div>
+        <div class="comp-cell comp-ee-val">Кольцо + Freemium + Подписка</div>
+      </div>
+
+      <div class="comp-row">
+        <div class="comp-cell comp-feature">Данные как актив</div>
+        <div class="comp-cell no">Фитнес-паттерны</div>
+        <div class="comp-cell no">Сон / HRV</div>
+        <div class="comp-cell no">Активность</div>
+        <div class="comp-cell yes comp-ee-val">Психологические паттерны + биосигналы — уникальный датасет</div>
+      </div>
+    </div>
+
+    <div class="comp-insight">
+      Whoop, Oura и Garmin решают задачу физического восстановления и фитнес-производительности. Ни один из них не работает с психологическим состоянием, не говорит на языке волн и не даёт инструментов для работы с собой в моменте. Energy Engine занимает незакрытую нишу — на пересечении биотрекинга и развития сознания.
+    </div>
+  </div>
+
+</div>
+</body>
+</html>
