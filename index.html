@@ -763,6 +763,320 @@
     .yes { color: #2a7a5a; font-weight: 700; }
     .no  { color: #aabccc; }
 
+    /* Chakra note */
+    .chakra-note {
+      font-size: 12.5px;
+      color: #4a6a84;
+      font-weight: 500;
+      font-style: italic;
+      border-left: 3px solid #c8a8d8;
+      padding-left: 12px;
+      line-height: 1.6;
+      margin-top: 4px;
+      font-family: 'Nunito', sans-serif;
+    }
+
+    .wm-chakra {
+      font-size: 10.5px;
+      color: #8a6aaa;
+      font-weight: 600;
+      font-family: 'Nunito', sans-serif;
+      min-width: 180px;
+      flex-shrink: 0;
+      font-style: italic;
+    }
+
+    /* Chakra section */
+    .chakra-section {
+      margin-top: 28px;
+    }
+
+    .chakra-intro {
+      font-size: 13.5px;
+      color: #4a5a6c;
+      line-height: 1.8;
+      margin-bottom: 20px;
+      border-left: 3px solid #c8a8d8;
+      padding-left: 16px;
+    }
+
+    .chakra-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+
+    .chakra-card-simple {
+      background: #fff;
+      border: 1.5px solid #e0d0ec;
+      border-radius: 9px;
+      padding: 11px 14px;
+    }
+
+    .chakra-card-simple .chakra-name {
+      font-size: 13px;
+      font-weight: 700;
+      color: #7a3a9a;
+      margin-bottom: 2px;
+    }
+
+    .chakra-card-simple .chakra-label {
+      font-size: 11.5px;
+      color: #9a7ab4;
+      font-style: italic;
+    }
+
+    .chakra-row {
+      display: grid;
+      grid-template-columns: 140px 120px 1fr 130px;
+      gap: 0;
+      border: 1.5px solid #e0d0ec;
+      border-radius: 10px;
+      overflow: hidden;
+      font-size: 12.5px;
+    }
+
+    .chakra-row.chakra-header {
+      background: #f3eaf9;
+      border-color: #c8a8d8;
+    }
+
+    .chakra-col {
+      padding: 10px 12px;
+      border-right: 1px solid #e8d8f0;
+      line-height: 1.5;
+    }
+
+    .chakra-col:last-child { border-right: none; }
+
+    .chakra-row.chakra-header .chakra-col {
+      font-size: 10px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: #7a5a9a;
+    }
+
+    .chakra-name {
+      font-weight: 700;
+      color: #7a3a9a;
+    }
+
+    .chakra-label {
+      font-size: 10.5px;
+      color: #9a7ab4;
+      font-style: italic;
+    }
+
+    .chakra-system {
+      font-size: 11.5px;
+      color: #4a6a8a;
+    }
+
+    .chakra-bio {
+      font-size: 11.5px;
+      color: #3a5a4a;
+    }
+
+    .chakra-sensor {
+      font-size: 11px;
+      color: #6a7a8a;
+    }
+
+    .sensor-badge {
+      display: inline-block;
+      background: #e8f4f0;
+      border: 1px solid #b8d8c8;
+      color: #3a7a5a;
+      border-radius: 4px;
+      padding: 1px 6px;
+      font-size: 10.5px;
+      font-weight: 700;
+      margin: 2px 2px 2px 0;
+    }
+
+    .sensor-badge.voice {
+      background: #f0e8f8;
+      border-color: #c8a8d8;
+      color: #7a3a9a;
+    }
+
+    .sensor-badge.eeg {
+      background: #fff0e8;
+      border-color: #d8b888;
+      color: #8a5a2a;
+    }
+
+    .chakra-device-block {
+      background: #faf5ff;
+      border: 1.5px solid #d8c0ec;
+      border-radius: 12px;
+      padding: 16px 20px;
+      margin-bottom: 20px;
+    }
+
+    .chakra-device-block h4 {
+      font-size: 13px;
+      font-weight: 800;
+      color: #7a3a9a;
+      margin-bottom: 10px;
+    }
+
+    .device-tier {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+    }
+
+    .device-tier-card {
+      background: #fff;
+      border: 1.5px solid #e0d0ec;
+      border-radius: 9px;
+      padding: 12px 14px;
+    }
+
+    .device-tier-card .tier-label {
+      font-size: 9.5px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: #9a7ab4;
+      margin-bottom: 4px;
+    }
+
+    .device-tier-card .tier-name {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: #3a4a5c;
+      margin-bottom: 4px;
+    }
+
+    .device-tier-card .tier-covers {
+      font-size: 11.5px;
+      color: #5a7a6a;
+      line-height: 1.5;
+    }
+
+    .chakra-scenario {
+      background: #fff;
+      border: 1.5px solid #c8dcea;
+      border-radius: 12px;
+      padding: 18px 22px;
+      margin-top: 4px;
+    }
+
+    .chakra-scenario h4 {
+      font-size: 13px;
+      font-weight: 800;
+      color: #2c4a62;
+      margin-bottom: 12px;
+    }
+
+    .scenario-flow {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 0;
+      border: 1.5px solid #d8e8f4;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    .scenario-step {
+      padding: 14px 14px;
+      border-right: 1px solid #d8e8f4;
+    }
+
+    .scenario-step:last-child { border-right: none; }
+
+    .scenario-step .step-num {
+      font-size: 9px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      color: #8ab4cc;
+      margin-bottom: 5px;
+    }
+
+    .scenario-step .step-title {
+      font-size: 12px;
+      font-weight: 800;
+      color: #2c4a62;
+      margin-bottom: 6px;
+    }
+
+    .scenario-step .step-body {
+      font-size: 11.5px;
+      color: #5a6a7a;
+      line-height: 1.6;
+    }
+
+    .scenario-step.highlight {
+      background: #f3eaf9;
+    }
+
+    /* Emerging competitors */
+    .comp-subtitle {
+      font-size: 13px;
+      font-weight: 800;
+      color: #4a8aaa;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-top: 28px;
+      margin-bottom: 14px;
+      font-family: 'Nunito', sans-serif;
+    }
+
+    .emerging-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .emerging-card {
+      border: 1.5px solid #c8dcea;
+      border-radius: 10px;
+      padding: 16px 18px;
+    }
+
+    .emerging-name {
+      font-size: 14px;
+      font-weight: 800;
+      color: #2c4a62;
+      margin-bottom: 4px;
+      font-family: 'Nunito', sans-serif;
+    }
+
+    .emerging-tag {
+      font-size: 10px;
+      font-weight: 700;
+      color: #5a8aaa;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      margin-bottom: 8px;
+      font-family: 'Nunito', sans-serif;
+    }
+
+    .emerging-desc {
+      font-size: 12.5px;
+      color: #5a7a96;
+      font-weight: 500;
+      line-height: 1.55;
+      margin-bottom: 10px;
+      font-family: 'Nunito', sans-serif;
+    }
+
+    .emerging-link {
+      font-size: 11.5px;
+      color: #4a8aaa;
+      font-weight: 700;
+      text-decoration: none;
+      font-family: 'Nunito', sans-serif;
+    }
+
+    .emerging-link:hover { color: #2c5a7a; }
+
     .comp-insight {
       font-size: 13.5px;
       font-weight: 600;
@@ -912,35 +1226,6 @@
             </div>
           </div>
 
-          <div class="wave-map-title">Как биосигналы матчатся с волновыми состояниями</div>
-          <div class="wave-map">
-            <div class="wave-map-row">
-              <div class="wm-wave delta">δ Дельта</div>
-              <div class="wm-state">Глубокий сон · восстановление</div>
-              <div class="wm-signals">ЧСС ↓↓ · HRV высокий · температура стабильная · дыхание медленное</div>
-            </div>
-            <div class="wave-map-row">
-              <div class="wm-wave theta">θ Тета</div>
-              <div class="wm-state">Медитация · интуиция · REM</div>
-              <div class="wm-signals">HRV вариативный · ЧСС низкий · EDA спокойный · температура тёплая</div>
-            </div>
-            <div class="wave-map-row">
-              <div class="wm-wave alpha">α Альфа</div>
-              <div class="wm-state">Поток · расслабленное внимание</div>
-              <div class="wm-signals">HRV высокий · ЧСС умеренный · EDA низкий · дыхание ровное</div>
-            </div>
-            <div class="wave-map-row">
-              <div class="wm-wave beta">β Бета</div>
-              <div class="wm-state">Фокус / тревога · перегруз</div>
-              <div class="wm-signals">HRV ↓ · ЧСС ↑ · температура падает · EDA скачет · дыхание учащается</div>
-            </div>
-            <div class="wave-map-row">
-              <div class="wm-wave gamma">γ Гамма</div>
-              <div class="wm-state">Пиковая когниция · инсайт</div>
-              <div class="wm-signals">HRV специфический паттерн · ЧСС умеренно высокий · EDA активный</div>
-            </div>
-          </div>
-
           <div class="wave-inference">
             Комбинация этих сигналов + AI-модель → точность распознавания нейронного состояния <strong>70–85%</strong>. Чем дольше используется — тем точнее: модель обучается на конкретном человеке.
           </div>
@@ -1006,6 +1291,136 @@
       <div class="tag">Саморазвитие</div>
       <div class="tag">Осознанность</div>
       <div class="tag">Саморегуляция</div>
+    </div>
+  </div>
+
+  <!-- Section: Язык чакр -->
+  <div class="section">
+    <div class="section-tag">Дополнительный язык — Чакры</div>
+    <div class="section-title">Чакры как карта состояний тела и психики</div>
+
+    <div class="chakra-section">
+
+      <div class="chakra-intro">
+        Чакры — это энергетические центры в индийской философии, каждый из которых соответствует определённым органам, нервным сплетениям, эмоциям и состояниям. Это не мистика и не биосигнал в прямом смысле — это тысячелетняя карта психофизических состояний человека. Наука и эта модель пересекаются в нескольких конкретных точках.
+      </div>
+
+      <!-- Chakra list -->
+      <div class="chakra-grid" style="grid-template-columns: repeat(2, 1fr); gap: 8px;">
+        <div class="chakra-card-simple">
+          <div class="chakra-name">Муладхара</div>
+          <div class="chakra-label">корень · безопасность</div>
+        </div>
+        <div class="chakra-card-simple">
+          <div class="chakra-name">Свадхистхана</div>
+          <div class="chakra-label">крестец · эмоции · желание</div>
+        </div>
+        <div class="chakra-card-simple">
+          <div class="chakra-name">Манипура</div>
+          <div class="chakra-label">солнечное сплетение · воля · тревога</div>
+        </div>
+        <div class="chakra-card-simple">
+          <div class="chakra-name">Анахата</div>
+          <div class="chakra-label">сердце · любовь · связь</div>
+        </div>
+        <div class="chakra-card-simple">
+          <div class="chakra-name">Вишудха</div>
+          <div class="chakra-label">горло · самовыражение · честность</div>
+        </div>
+        <div class="chakra-card-simple">
+          <div class="chakra-name">Аджна</div>
+          <div class="chakra-label">третий глаз · интуиция · ясность</div>
+        </div>
+        <div class="chakra-card-simple" style="grid-column: 1 / -1; max-width: 50%;">
+          <div class="chakra-name">Сахасрара</div>
+          <div class="chakra-label">коронная · осознанность · единство</div>
+        </div>
+      </div>
+
+      <!-- Wave map -->
+      <div class="wave-map-title" style="margin-top: 20px;">Как биосигналы матчатся с волновыми состояниями</div>
+      <div class="wave-map">
+        <div class="wave-map-row">
+          <div class="wm-wave delta">δ Дельта</div>
+          <div class="wm-state">Глубокий сон · восстановление</div>
+          <div class="wm-signals">ЧСС ↓↓ · HRV высокий · температура стабильная · дыхание медленное</div>
+          <div class="wm-chakra">Муладхара · корень · безопасность</div>
+        </div>
+        <div class="wave-map-row">
+          <div class="wm-wave theta">θ Тета</div>
+          <div class="wm-state">Медитация · интуиция · REM</div>
+          <div class="wm-signals">HRV вариативный · ЧСС низкий · EDA спокойный · температура тёплая</div>
+          <div class="wm-chakra">Аджна · третий глаз · интуиция</div>
+        </div>
+        <div class="wave-map-row">
+          <div class="wm-wave alpha">α Альфа</div>
+          <div class="wm-state">Поток · расслабленное внимание</div>
+          <div class="wm-signals">HRV высокий · ЧСС умеренный · EDA низкий · дыхание ровное</div>
+          <div class="wm-chakra">Анахата · сердце · когерентность · любовь</div>
+        </div>
+        <div class="wave-map-row">
+          <div class="wm-wave beta">β Бета</div>
+          <div class="wm-state">Фокус / тревога · перегруз</div>
+          <div class="wm-signals">HRV ↓ · ЧСС ↑ · температура падает · EDA скачет · дыхание учащается</div>
+          <div class="wm-chakra">Манипура · солнечное сплетение · контроль / страх</div>
+        </div>
+        <div class="wave-map-row">
+          <div class="wm-wave gamma">γ Гамма</div>
+          <div class="wm-state">Пиковая когниция · инсайт</div>
+          <div class="wm-signals">HRV специфический паттерн · ЧСС умеренно высокий · EDA активный</div>
+          <div class="wm-chakra">Сахасрара · коронная · единство · осознанность</div>
+        </div>
+      </div>
+
+      <!-- Device solution -->
+      <div class="chakra-device-block">
+        <h4>Какие устройства нужны для покрытия</h4>
+        <div class="device-tier">
+          <div class="device-tier-card">
+            <div class="tier-label">MVP — базовое покрытие</div>
+            <div class="tier-name">Кольцо Energy Engine</div>
+            <div class="tier-covers">Покрывает 5 из 7 чакр через HRV, EDA, температуру, ЧСС, стадии сна. Муладхара, Свадхистхана, Манипура, Анахата, Аджна.</div>
+          </div>
+          <div class="device-tier-card">
+            <div class="tier-label">+ Голосовой анализ</div>
+            <div class="tier-name">Смартфон (микрофон)</div>
+            <div class="tier-covers">Вишудха через vocal biomarkers. 30-секундная запись голоса при открытии приложения — анализ тона, темпа, дрожания. Никаких доп. устройств.</div>
+          </div>
+          <div class="device-tier-card">
+            <div class="tier-label">Апсайд — Premium</div>
+            <div class="tier-name">EEG-гарнитура (партнёрство)</div>
+            <div class="tier-covers">Аджна + Сахасрара точно через мозговые волны. Интеграция с Muse, Dreem или аналогами. Не наш девайс — партнёрство или открытый API.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scenario example -->
+      <div class="chakra-scenario">
+        <h4>Сценарий: человек в упадке — система понимает что происходит</h4>
+        <div class="scenario-flow">
+          <div class="scenario-step">
+            <div class="step-num">Шаг 1 — Данные</div>
+            <div class="step-title">Кольцо замечает</div>
+            <div class="step-body">HRV низкий всю ночь. EDA повышен с утра. Температура тела чуть ниже нормы. Дыхание поверхностное. Человек говорит в приложении: голос медленный, паузы длиннее обычного.</div>
+          </div>
+          <div class="scenario-step highlight">
+            <div class="step-num">Шаг 2 — Интерпретация</div>
+            <div class="step-title">AI распознаёт паттерн</div>
+            <div class="step-body">Манипура под давлением: тревога и истощение в теле. Анахата закрыта: низкая когерентность, ощущение разъединённости. Вишудха: голос указывает на депрессивный аффект.</div>
+          </div>
+          <div class="scenario-step">
+            <div class="step-num">Шаг 3 — Язык</div>
+            <div class="step-title">Система говорит с пользователем</div>
+            <div class="step-body">«Твоя система сегодня в режиме защиты. Солнечное сплетение напряжено, сердечный ритм нестабилен. Это нормальная реакция тела на нагрузку — давай поработаем с этим.»</div>
+          </div>
+          <div class="scenario-step">
+            <div class="step-num">Шаг 4 — Практика</div>
+            <div class="step-title">Предлагает выход</div>
+            <div class="step-body">Дыхание 4-7-8 на 5 минут (активирует парасимпатику → Анахата). Боди-скан с фокусом на живот (Манипура). Голосовое письмо — проговорить что угнетает (Вишудха).</div>
+          </div>
+        </div>
+      </div>
+
     </div>
   </div>
 
@@ -1437,7 +1852,46 @@
     <div class="comp-insight">
       Whoop, Oura и Garmin решают задачу физического восстановления и фитнес-производительности. Ни один из них не работает с психологическим состоянием, не говорит на языке волн и не даёт инструментов для работы с собой в моменте. Energy Engine занимает незакрытую нишу — на пересечении биотрекинга и развития сознания.
     </div>
+
+    <div class="comp-subtitle">Смежные устройства и стартапы — новое поколение</div>
+
+    <div class="emerging-grid">
+
+      <div class="emerging-card">
+        <div class="emerging-name">HeartMath Inner Balance</div>
+        <div class="emerging-tag">Когерентность сердца · HRV</div>
+        <div class="emerging-desc">35+ лет исследований HeartMath Institute. Устройство измеряет HRV и обучает переходить в состояние сердечной когерентности — высокий HRV + синхронизация ритмов. Прямое пересечение с состоянием анахата / альфа-волн. Цена: ~$130–$299.</div>
+        <a class="emerging-link" href="https://www.heartmath.com/inner-balance/" target="_blank">heartmath.com →</a>
+      </div>
+
+      <div class="emerging-card">
+        <div class="emerging-name">Muse EEG Headband</div>
+        <div class="emerging-tag">Прямое измерение мозговых волн</div>
+        <div class="emerging-desc">Единственный массовый потребительский ЭЭГ-девайс. Измеряет альфа, бета, тета волны напрямую через электроды на голове. Используется для медитации и нейрофидбека. Ближайший конкурент в части языка волн. Цена: $295 + $50/год подписка.</div>
+        <a class="emerging-link" href="https://choosemuse.com" target="_blank">choosemuse.com →</a>
+      </div>
+
+      <div class="emerging-card">
+        <div class="emerging-name">Empatica EmbracePlus</div>
+        <div class="emerging-tag">EDA + биосигналы · медицинский класс</div>
+        <div class="emerging-desc">Исследовательский браслет клинического уровня: EDA, PPG, температура, акселерометр. Разработан с NASA и US Army. Сертифицирован как медицинское устройство класса IIa. Используется в исследованиях стресса, ПТСР, эпилепсии. Рынок — research и клиники.</div>
+        <a class="emerging-link" href="https://www.empatica.com/embraceplus" target="_blank">empatica.com →</a>
+      </div>
+
+      <div class="emerging-card">
+        <div class="emerging-name">Sonde Health / Ellipsis Health</div>
+        <div class="emerging-tag">Голосовые биомаркеры · mental health</div>
+        <div class="emerging-desc">Анализируют голос: тон, темп, паузы, тремор — и детектируют депрессию, тревогу, ПТСР с точностью клинической диагностики. Sonde сотрудничает с Qualcomm для интеграции в смартфоны. Рынок голосовых биомаркеров: $1.08B сейчас → $5.4B к 2035.</div>
+        <a class="emerging-link" href="https://canaryspeech.com/blog/5-vocal-biomarker-trends-to-watch/" target="_blank">Vocal biomarkers 2025 →</a>
+      </div>
+
+    </div>
+
+    <div class="comp-insight" style="margin-top: 16px;">
+      Muse измеряет волны, но не работает с психологией. HeartMath работает с сердечной когерентностью, но не имеет AI-компаньона. Empatica — клинический инструмент, не потребительский. Vocal biomarkers — перспективная технология без девайса. Energy Engine соединяет всё это в один продукт с языком состояний и инструментами выхода.
+    </div>
   </div>
+
 
 </div>
 </body>
