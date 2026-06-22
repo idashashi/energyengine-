@@ -21,6 +21,44 @@
       margin: 0 auto;
     }
 
+    /* Navigation */
+    html { scroll-behavior: smooth; }
+
+    .doc-nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: #ffffff;
+      border: 1.5px solid #c8dcea;
+      border-radius: 12px;
+      padding: 10px 16px;
+      margin-bottom: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      box-shadow: 0 2px 12px rgba(44,74,98,0.08);
+    }
+
+    .nav-item {
+      font-family: 'Nunito', sans-serif;
+      font-size: 11.5px;
+      font-weight: 700;
+      color: #4a7a9a;
+      text-decoration: none;
+      padding: 5px 12px;
+      border-radius: 20px;
+      border: 1.5px solid #d4e8f4;
+      background: #f4f9fc;
+      transition: background 0.15s, color 0.15s, border-color 0.15s;
+      white-space: nowrap;
+    }
+
+    .nav-item:hover {
+      background: #e0f0f8;
+      color: #2c4a62;
+      border-color: #8ab4cc;
+    }
+
     /* Header */
     .header {
       background: #ffffff;
@@ -1142,8 +1180,23 @@
     <div class="subtitle">Биотех · Психология · Саморазвитие</div>
   </div>
 
+  <!-- Navigation -->
+  <nav class="doc-nav">
+    <a class="nav-item" href="#s-idea">Big Idea</a>
+    <a class="nav-item" href="#s-vision">Видение</a>
+    <a class="nav-item" href="#s-product">Продукт</a>
+    <a class="nav-item" href="#s-chakras">Энерг. центры</a>
+    <a class="nav-item" href="#s-market">Рынок</a>
+    <a class="nav-item" href="#s-audience">Аудитория</a>
+    <a class="nav-item" href="#s-trends">Тренды</a>
+    <a class="nav-item" href="#s-people">Люди</a>
+    <a class="nav-item" href="#s-competitors">Конкуренты</a>
+    <a class="nav-item" href="#s-devices">Устройства</a>
+    <a class="nav-item" href="#s-traditions">Традиции</a>
+  </nav>
+
   <!-- Big Idea -->
-  <div class="section big-idea-section">
+  <div id="s-idea" class="section big-idea-section">
     <div class="section-tag">Big Idea</div>
     <div class="big-idea-quote">
       <div class="big-quote-text">Один осознанный человек меняет свою жизнь.<br>Миллион осознанных людей меняют мир.</div>
@@ -1151,7 +1204,7 @@
   </div>
 
   <!-- Section: Quote from Dasha -->
-  <div class="section quote-section">
+  <div id="s-vision" class="section quote-section">
     <div class="section-tag">Видение основателя</div>
     <h2>Зачем этот продукт</h2>
 
@@ -1185,7 +1238,7 @@
   </div>
 
   <!-- Section 1: Исходное описание -->
-  <div class="section">
+  <div id="s-product" class="section">
     <div class="section-tag">Раздел 1</div>
     <h2>Описание продукта</h2>
 
@@ -1295,7 +1348,7 @@
   </div>
 
   <!-- Section: Язык чакр -->
-  <div class="section">
+  <div id="s-chakras" class="section">
     <div class="section-tag">Дополнительный язык — Энергетические центры</div>
     <div class="section-title">Чакры как карта состояний тела и психики</div>
 
@@ -1425,7 +1478,7 @@
   </div>
 
   <!-- Section 2: Рынок — три пересекающихся круга -->
-  <div class="section">
+  <div id="s-market" class="section">
     <div class="section-tag">Раздел 2</div>
     <h2>Рынок — три пересекающихся мира</h2>
 
@@ -1588,7 +1641,7 @@
   </div>
 
   <!-- Section: Целевая аудитория -->
-  <div class="section">
+  <div id="s-audience" class="section">
     <div class="section-tag">Целевая аудитория</div>
     <h2>Кто это покупает</h2>
 
@@ -1628,7 +1681,7 @@
   </div>
 
   <!-- Section 3: Наука, Метафизика, Биоритмы -->
-  <div class="section">
+  <div id="s-trends" class="section">
     <div class="section-tag">Раздел 3</div>
     <h2>Фундамент продукта</h2>
 
@@ -1684,7 +1737,7 @@
   </div>
 
   <!-- Section: Авторы и лидеры -->
-  <div class="section">
+  <div id="s-people" class="section">
     <div class="section-tag">Вдохновение и контекст</div>
     <h2>Люди, которые это исследовали</h2>
 
@@ -1802,7 +1855,7 @@
   </div>
 
   <!-- Section: Конкурентный анализ -->
-  <div class="section">
+  <div id="s-competitors" class="section">
     <div class="section-tag">Конкурентный анализ</div>
     <h2>Energy Engine vs. рынок</h2>
 
@@ -1948,7 +2001,7 @@
   </div>
 
   <!-- Section: Карта устройств -->
-  <div class="section">
+  <div id="s-devices" class="section">
     <div class="section-tag">Карта устройств</div>
     <div class="section-title">Что и чем можно измерить</div>
 
@@ -2453,7 +2506,7 @@
   </div>
 
   <!-- Section: Духовные традиции -->
-  <div class="section">
+  <div id="s-traditions" class="section">
     <div class="section-tag">Духовные традиции</div>
     <div class="section-title">Сознание языком духовных традиций</div>
 
